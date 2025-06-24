@@ -16,7 +16,26 @@ While the Tag Editor offers a useful look at how your caption will appear in you
 
 ## Tag Editor
 
-In Tag Editor, you will see a grid of boxes containing the tags for the current caption (which, again, pertains to the image displayed on the right).
+In Tag Editor, you will see a grid of boxes containing the tags which pertain to the current caption (which, again, pertains to the image displayed on the right).
 
-The very first tag, colored in gold and accompanied by a 🔒 icon, is your **trigger word**. If you've worked with [Low Rank Adaptions](https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)#Low-rank_adaptation) (LoRA) before, you may be aware that this word is (usually) integral to them being useful. As such, this tag is protected during your session as you edit the dataset. It may not be removed, nor may you change it mid-session.
+### Trigger Word
 
+The very first tag, colored in gold and accompanied by a 🔒 icon, is your **trigger word**. If you've worked with [Low Rank Adaptions](https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)#Low-rank_adaptation) (LoRA) before, you may be aware that this word is (usually) integral to them being useful. As such, this tag is protected during your session as you edit the dataset. It may not be removed, nor may you change it mid-session. This tag is established when you first load your chosen directory, based on the first word that the Manager encounters **and** within the first TXT file that it encounters.
+
+### Deleting Tags
+
+Above the grid, you should see some radio buttons. Your settings here determine the behavior of your mouse events **when clicking on a tag.** By default, the behavior is set to merely delete the selected tag from the current caption, but where the Manager becomes most useful is the ability to delete/add a tag from/to **ALL** other existing captions in the dataset. So, if you knew that every image in your dataset contains trees, and you don't wish these trees to define what your Trigger Word refers to, you can extrapolate a tag from the current caption to all of the others!
+
+There is a more efficient way of doing this, however. If you navigate to the tag entry widget again, you'll find that similar radio buttons exist for its own behavior, and they will work exactly as you would expect. You may notice that no deletion method exists here; but there is a way!
+
+To negate your tag entry, simply precede your word or phrase with one or more dashes (-), as we are now _subtracting_ tags! You will also notice that, while doing this, the autocomplete feature will switch its behavior to look for tags within the current entry that can be deleted.
+
+## Options Tab
+
+### Saving the Dataset
+
+Be aware that during a single session in the Manager, you are only ever editing an internal cache within the program, loaded into memory. None of your changes are being made directly to the TXT files! To save your changes, press the `Save Dataset` button under the Options tab. This will save all of your captions to their appropriate TXT paths.
+
+Should you ever need to make further changes to the dataset, you can always load the same directory again as you did before.
+
+Save early, and save often!
