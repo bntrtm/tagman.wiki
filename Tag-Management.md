@@ -32,6 +32,8 @@ Above the grid, you should see some radio buttons. Your settings here determine 
 
 There is a more efficient way of doing this, however. If you navigate to the tag entry widget again, you'll find that similar radio buttons exist for its own behavior, and they will work exactly as you would expect. You may notice that no deletion method exists here; but there is a way!
 
+![ltm_negate](https://github.com/user-attachments/assets/289b15c6-cb1c-4652-a5b5-9b63d8fad1d4)
+
 To negate your tag entry, simply precede your word or phrase with one or more dashes (-), as we are now _subtracting_ tags! You will also notice that, while doing this, the autocomplete feature will switch its behavior to look for tags within the current entry that can be deleted.
 
 ## Navigation
