@@ -38,7 +38,9 @@ To negate your tag entry, simply precede your word or phrase with one or more da
 
 ## Navigation
 
-To navigate to other captions to edit, press the left and right arrow buttons above the image display:
+To navigate to other captions to edit, press the <Control> key with a <Left> or <Right> arrow key.
+
+Alternatively, you can press the left and right arrow buttons within the GUI above the image display:
 
 ![ltm_nav](https://github.com/user-attachments/assets/8d0fa12f-d4f5-46d2-8df2-05cc679b8e7c)
 
