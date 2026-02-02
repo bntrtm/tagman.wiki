@@ -23,7 +23,7 @@ In Tag Editor, you will see a grid of boxes containing the tags which pertain to
 
 ### Trigger Word
 
-The very first tag, colored in gold and accompanied by a 🔒 icon, is your **trigger word**. If you've worked with [Low Rank Adaptions](https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)#Low-rank_adaptation) (LoRA) before, you may be aware that this word is (usually) integral to them being useful. As such, this tag is protected during your session as you edit the dataset. It may not be removed, nor may you change it mid-session. This tag is established when you first load your chosen directory, based on the first word that the Manager encounters **and** within the first TXT file that it encounters.
+The very first tag, colored in gold and accompanied by a 🔒 icon, is your **trigger word**. This allows all images within your chosen dataset to be attributed a common name. If you've worked with ML concepts such as [Low Rank Adaptions](https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)#Low-rank_adaptation) (LoRA) before, you may be aware that this word is (usually) integral to them being useful. As such, this tag is protected during your session as you edit the dataset. It may not be removed, nor may you change it mid-session. This tag is established when you first load your chosen directory, based on the first word that the Manager encounters **and** within the first `*.txt* file that it encounters when searching recursively through dataset directories.
 
 ### Deleting Tags
 ![ltm_radios1](https://github.com/user-attachments/assets/8e77074a-b6e9-4244-b119-50e97e7d1942)
